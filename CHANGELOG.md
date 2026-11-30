@@ -5,6 +5,13 @@ version). From v0.8.0 on, entries are written by [release-please](https://github
 from conventional commits; the same notes are published as
 [GitHub Releases](https://github.com/GreenMachine582/greentechhub-fastapi/releases).
 
+## [0.19.1](https://github.com/GreenMachine582/greentechhub-fastapi/compare/v0.19.0...v0.19.1) (2026-11-30)
+
+
+### Build
+
+* **deps:** greentechhub-core v0.18.0 ([2aab1ec](https://github.com/GreenMachine582/greentechhub-fastapi/commit/2aab1ec9d97d460267eda23303d3c79139163b4c))
+
 ## [0.19.0](https://github.com/GreenMachine582/greentechhub-fastapi/compare/v0.18.0...v0.19.0) (2026-11-05)
 
 
